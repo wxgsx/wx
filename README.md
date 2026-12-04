@@ -1,6 +1,6 @@
 # 万象
 
-在Android手机上，免Root使用Xposed插件。
+万象是一款 Android 应用多开工具。万象多开版用于管理应用分身，万象插件版支持在容器内免Root使用Xposed。
 
 [下载插件版](https://github.com/wxgsx/wx/releases/latest) · [查看全部版本与多开版](https://github.com/wxgsx/wx/releases)
 
@@ -8,10 +8,10 @@
 
 ## 选择版本
 
-| 版本 | 安装包  | 适用场景 |
-| --- | --- | --- |
-| 插件版 | `wx-release-plugin.apk` | 使用Xposed插件 |
-| 多开版 | `wx-release-multi.apk`  | 只需要应用多开 |
+| 版本       | 安装包                  | 适用场景                     |
+| ---------- | ----------------------- | ---------------------------- |
+| 万象插件版 | `wx-release-plugin.apk` | 授权后在容器内免Root使用模块 |
+| 万象多开版 | `wx-release-multi.apk`  | 管理应用分身和多开实例       |
 
 ## 已经适配的软件
 
